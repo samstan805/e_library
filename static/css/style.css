@@ -1,0 +1,3 @@
+/* Custom styles for E-Library */
+body { background: #f8f9fa; }
+.card { border: none; box-shadow: 0 2px 12px rgba(0,0,0,.06); }
